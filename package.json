@@ -1,0 +1,22 @@
+{
+  "name": "qa-online-shop-iqwjna",
+  "version": "1.0.0",
+  "description": "Your assignment is to write automated test cases for an online shop to test the core functionality of the site.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cypress/webpack-preprocessor": "^7.0.1",
+    "@types/cypress": "^0.1.6",
+    "@types/jest": "^30.0.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^24.3.1",
+    "cypress": "^14.5.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
